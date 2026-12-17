@@ -447,7 +447,7 @@ export default function ServiceDetail() {
                   <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-white p-1 shrink-0 overflow-hidden bg-white shadow-md">
                     <img
                       src={panditImg}
-                      alt="वैदिक पुरोहित पंडित दीपक पंड्या - उज्जैन सिद्ध पीठ"
+                      alt="वैदिक पंडित दीपक पंड्या - उज्जैन सिद्ध पीठ"
                       className="w-full h-full object-cover rounded-full"
                     />
                   </div>

@@ -113,7 +113,7 @@ export default function Booking() {
                 <div className="flex items-center gap-4 mb-4">
                   <img
                     src={panditImg}
-                    alt="वैदिक पुरोहित पंडित दीपक पंड्या - उज्जैन पूजा बुकिंग"
+                    alt="वैदिक पंडित दीपक पंड्या - उज्जैन पूजा बुकिंग"
                     className="w-16 h-16 rounded-full object-cover border-2 border-[#D97706]"
                   />
                   <div>

@@ -41,7 +41,7 @@ const HERO_SLIDES = [
   {
     type: 'image',
     image: panditImg,
-    badge: { hi: 'प्रधान पुरोहित', en: 'CHIEF VEDIC PUROHIT' },
+    badge: { hi: 'प्रधान पंडित', en: 'CHIEF VEDIC PANDIT' },
     title: { hi: 'वैदिक पंडित दीपक पंड्या (15+ वर्षों का अनुभव)', en: 'Vedic Pandit Deepak Pandya (15+ Yrs Exp)' },
   },
   {
@@ -146,7 +146,7 @@ function Hero() {
             <div className="grid grid-cols-3 gap-2 sm:gap-3 w-full max-w-xl">
               {[
                 { t: 'SHUKLA YAJURVEDA', s: { hi: '100% प्रामाणिक विधि', en: '100% Authentic Vidhi' } },
-                { t: '15+ YRS PUROHIT', s: { hi: 'सिद्ध पीठ अनुभव', en: 'Siddha Peeth Exp' } },
+                { t: '15+ YRS PANDIT', s: { hi: 'सिद्ध पीठ अनुभव', en: 'Siddha Peeth Exp' } },
                 { t: '3.9 STAR RATING', s: { hi: '56+ संतुष्ट भक्त', en: '56+ Happy Devotees' } },
               ].map((card, i) => (
                 <div key={i} className="bg-white/80 backdrop-blur-sm p-2.5 sm:p-3 rounded-xl border border-[#E8DCC8] text-center">
@@ -242,7 +242,7 @@ function Hero() {
                 </div>
                 <div className="flex items-center gap-1 text-emerald-700 font-semibold text-xs sm:text-sm">
                   <svg className="w-4 h-4 shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" /></svg>
-                  {t({ hi: 'Verified Ujjain Purohit', en: 'Verified Ujjain Purohit' })}
+                  {t({ hi: 'Verified Ujjain Pandit', en: 'Verified Ujjain Pandit' })}
                 </div>
               </div>
             </div>
@@ -337,13 +337,13 @@ function AboutSnippet() {
             <div className="rounded-3xl overflow-hidden aspect-[3/4] sm:aspect-[4/5] max-h-[480px] border-2 border-[#E8DCC8] relative group bg-[#1C0A00] shadow-[0_12px_40px_rgba(45,27,0,0.12)]">
               <img
                 src={panditImg}
-                alt="वैदिक पुरोहित पंडित दीपक पंड्या - मंगल दोष पूजन उज्जैन"
+                alt="वैदिक पंडित दीपक पंड्या - मंगल दोष पूजन उज्जैन"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
                 <div className="flex flex-wrap gap-2 mb-2">
                   <span className="px-3 py-1 rounded-full bg-[#D97706]/90 text-white text-xs font-bold">15+ {t({ hi: 'वर्ष अनुभव', en: 'Years Exp' })}</span>
-                  <span className="px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold backdrop-blur-sm">{t({ hi: 'वैदिक पुरोहित', en: 'Vedic Priest' })}</span>
+                  <span className="px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold backdrop-blur-sm">{t({ hi: 'वैदिक पंडित', en: 'Vedic Pandit' })}</span>
                 </div>
                 <p className="text-xl sm:text-2xl font-bold text-white font-heading">{t(C.panditName)}</p>
                 <p className="text-xs text-[#F5C842] mt-1">📍 {t(C.location)}</p>
@@ -513,7 +513,7 @@ const HOME_FAQS = [
   { q: { hi: 'कालसर्प दोष की पूजा उज्जैन में कैसे करवाएं?', en: 'How to get Kaal Sarp Dosh puja done in Ujjain?' }, a: { hi: 'उज्जैन में कालसर्प दोष निवारण के लिए +91 62634 01651 पर WhatsApp करें या बुकिंग फ़ॉर्म भरें। पंडित जी नाम, गोत्र और कुंडली देखकर उचित तिथि और विधि बताएंगे।', en: 'For Kaal Sarp Dosh puja in Ujjain, WhatsApp +91 62634 01651 or fill the booking form. Pandit ji will review your kundali and suggest the right date and procedure.' } },
   { q: { hi: 'बाहर के शहर से उज्जैन पूजा बुकिंग कैसे होगी?', en: 'How to book puja in Ujjain from another city?' }, a: { hi: 'इंदौर, भोपाल, दिल्ली, मुंबई या किसी भी शहर से WhatsApp पर नाम, गोत्र, जन्म विवरण भेजें। पंडित जी आपकी ओर से संकल्प लेकर पूजा करेंगे और वीडियो भेजेंगे।', en: 'From Indore, Bhopal, Delhi, Mumbai or any city — send your name, gotra, and birth details via WhatsApp. Pandit ji will perform the puja on your behalf with video proof.' } },
   { q: { hi: 'पूजा में कितना खर्च आता है?', en: 'What is the cost of puja?' }, a: { hi: 'पूजा का खर्च पूजा के प्रकार और विधि पर निर्भर करता है। सटीक जानकारी के लिए +91 62634 01651 पर सीधे संपर्क करें।', en: 'The puja cost depends on the type and scale of ritual. Contact directly at +91 62634 01651 for exact information.' } },
-  { q: { hi: 'पंडित दीपक पंड्या कौन हैं?', en: 'Who is Pandit Deepak Pandya?' }, a: { hi: 'पंडित दीपक पंड्या उज्जैन के वैदिक पुरोहित हैं जिनका अनुभव 15+ वर्षों का है। वे मंगलनाथ मंदिर, राम घाट एवं महाकाल परिसर में सभी अनुष्ठान संपन्न करवाते हैं।', en: 'Pandit Deepak Pandya is a Vedic priest from Ujjain with 15+ years of experience performing all Vedic rituals at Mangalnath Temple, Ram Ghat, and Mahakal complex.' } },
+  { q: { hi: 'पंडित दीपक पंड्या कौन हैं?', en: 'Who is Pandit Deepak Pandya?' }, a: { hi: 'पंडित दीपक पंड्या उज्जैन के वैदिक पंडित हैं जिनका अनुभव 15+ वर्षों का है। वे मंगलनाथ मंदिर, राम घाट एवं महाकाल परिसर में सभी अनुष्ठान संपन्न करवाते हैं।', en: 'Pandit Deepak Pandya is a Vedic Pandit from Ujjain with 15+ years of experience performing all Vedic rituals at Mangalnath Temple, Ram Ghat, and Mahakal complex.' } },
   { q: { hi: 'क्या ऑनलाइन पूजा बुकिंग संभव है?', en: 'Is online puja booking possible?' }, a: { hi: 'हाँ। WhatsApp (+91 62634 01651) पर या वेबसाइट के बुकिंग फ़ॉर्म के माध्यम से ऑनलाइन संकल्प और पूजा बुकिंग की जा सकती है।', en: 'Yes. Online sankalp and puja booking can be done via WhatsApp (+91 62634 01651) or the booking form on this website.' } },
 ];
 
@@ -593,7 +593,7 @@ export default function Home() {
     : 'Mangal Dosh Puja Ujjain | Mangal Dosh Nivaran Pooja | Pandit Deepak Pandya';
 
   const homeDesc = lang === 'hi'
-    ? 'उज्जैन श्री मंगलनाथ मंदिर में 100% प्रामाणिक मंगल दोष पूजा, मंगल दोष निवारण पूजा, कालसर्प दोष निवारण। 15+ वर्ष अनुभवी वैदिक पुरोहित पंडित दीपक पंड्या — पूजा विधि, दक्षिणा व बुकिंग जानकारी के लिए अभी संपर्क करें।'
+    ? 'उज्जैन श्री मंगलनाथ मंदिर में 100% प्रामाणिक मंगल दोष पूजा, मंगल दोष निवारण पूजा, कालसर्प दोष निवारण। 15+ वर्ष अनुभवी वैदिक पंडित दीपक पंड्या — पूजा विधि, दक्षिणा व बुकिंग जानकारी के लिए अभी संपर्क करें।'
     : 'Authentic Mangal Dosh Puja & Mangal Dosh Nivaran Pooja at Shri Mangalnath Mandir Ujjain by Pandit Deepak Pandya. 15+ years experience, transparent pricing, real photos. Book now — 24x7.';
 
   const homeFaqSchema = {

@@ -172,7 +172,7 @@ export default function KundliAnalysis() {
                 <div className="mt-8 pt-6 border-t border-[#F0E6D8] flex items-center gap-4">
                   <img
                     src={panditImg}
-                    alt="वैदिक पुरोहित पंडित दीपक पंड्या - उज्जैन कुंडली विश्लेषण"
+                    alt="वैदिक पंडित दीपक पंड्या - उज्जैन कुंडली विश्लेषण"
                     className="w-14 h-14 rounded-full object-cover border-2 border-[#D97706]"
                   />
                   <div>

@@ -220,7 +220,7 @@ export function BlogDetail() {
               <div className="bg-white rounded-3xl p-6 border-2 border-[#E8DCC8] shadow-sm text-center">
                 <img
                   src={panditImg}
-                  alt="वैदिक पुरोहित पंडित दीपक पंड्या - उज्जैन सिद्ध पीठ"
+                  alt="वैदिक पंडित दीपक पंड्या - उज्जैन सिद्ध पीठ"
                   className="w-20 h-20 rounded-full object-cover mx-auto mb-3 border-2 border-[#D97706]"
                 />
                 <h4 className="font-heading font-bold text-base text-[#1F160F]">पंडित दीपक पंड्या</h4>

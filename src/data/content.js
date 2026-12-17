@@ -31,7 +31,7 @@ export const CONTENT = {
   },
 
   hero: {
-    badge: { hi: 'उज्जैन के प्रामाणिक वैदिक पुरोहित', en: 'Trusted Vedic Pandit of Ujjain' },
+    badge: { hi: 'उज्जैन के प्रामाणिक वैदिक पंडित', en: 'Trusted Vedic Pandit of Ujjain' },
     title: {
       hi: 'मंगल दोष पूजा एवं\nसमस्त वैदिक अनुष्ठान',
       en: 'Mangal Dosh Puja &\nAll Vedic Rituals',

@@ -48,7 +48,7 @@ export default function About() {
         <div className="relative z-10 max-w-4xl mx-auto px-4">
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-gold/60 bg-[#FFF7E6] text-[#8C3814] text-xs font-bold font-sans uppercase tracking-wider mb-4 shadow-xs">
             <span className="text-gold">✦</span>
-            <span>{t({ hi: 'वैदिक पुरोहित परंपरा • उज्जैन सिद्ध पीठ', en: 'Vedic Purohit Lineage • Ujjain Siddha Peeth' })}</span>
+            <span>{t({ hi: 'वैदिक पंडित परंपरा • उज्जैन सिद्ध पीठ', en: 'Vedic Pandit Lineage • Ujjain Siddha Peeth' })}</span>
             <span className="text-gold">✦</span>
           </span>
 
@@ -58,8 +58,8 @@ export default function About() {
 
           <p className="text-[#5C4D3E] font-devanagari text-base sm:text-lg max-w-2xl mx-auto leading-relaxed font-medium">
             {t({
-              hi: 'महाकाल की पावन नगरी उज्जैन में 15+ वर्षों से वैदिक विधि-विधान द्वारा मंगल दोष, कालसर्प, पितृ दोष व समस्त अनुष्ठान संपन्न करवाने वाले प्रामाणिक पुरोहित।',
-              en: 'Authentic Vedic priest in the sacred city of Ujjain, performing Mangal Dosh, Kaal Sarp, Pitru Dosh, and divine Vedic rituals for 15+ years.',
+              hi: 'महाकाल की पावन नगरी उज्जैन में 15+ वर्षों से वैदिक विधि-विधान द्वारा मंगल दोष, कालसर्प, पितृ दोष व समस्त अनुष्ठान संपन्न करवाने वाले प्रामाणिक पंडित।',
+              en: 'Authentic Vedic Pandit in the sacred city of Ujjain, performing Mangal Dosh, Kaal Sarp, Pitru Dosh, and divine Vedic rituals for 15+ years.',
             })}
           </p>
 
@@ -76,12 +76,12 @@ export default function About() {
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-black">
                   <img
                     src={panditImg}
-                    alt="वैदिक पुरोहित पंडित दीपक पंड्या - उज्जैन मंगल दोष एवं कालसर्प पूजा"
+                    alt="वैदिक पंडित दीपक पंड्या - उज्जैन मंगल दोष एवं कालसर्प पूजा"
                     className="w-full h-full object-cover object-top"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-6 text-white">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5C842] text-[#1C0A00] text-xs font-bold font-heading self-start mb-2 uppercase tracking-wider">
-                      ✦ 15+ YRS VEDIC PUROHIT
+                      ✦ 15+ YRS VEDIC PANDIT
                     </span>
                     <h2 className="font-heading font-black text-2xl sm:text-3xl text-cream">
                       {t(C.panditName)}
@@ -98,7 +98,7 @@ export default function About() {
                     <span>3.9 (56+ Reviews)</span>
                   </div>
                   <div className="flex items-center gap-1 text-emerald-700 font-semibold">
-                    <span>✓</span> Verified Ujjain Purohit
+                    <span>✓</span> Verified Ujjain Pandit
                   </div>
                 </div>
               </div>
